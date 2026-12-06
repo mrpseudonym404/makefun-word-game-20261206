@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word Weld</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+
+  <section id="screen-howto" class="screen">
+    <h1 class="howto-title">HOW TO WELD</h1>
+    <div class="steps">
+      <div class="step"><span class="step-num">1.</span><span class="step-text">Two words share a cut.</span>
+        <span class="step-diagram"><span class="mini-tile">SMOKE</span> + <span class="mini-tile">FOG</span></span></div>
+      <div class="step"><span class="step-num">2.</span><span class="step-text">Weld start + end into one real word.</span>
+        <span class="step-diagram">SMO— + —G → SMOG</span></div>
+      <div class="step"><span class="step-num">3.</span><span class="step-text">More letters saved = more points.</span>
+        <span class="step-diagram">4 saved = 40 pts</span></div>
+    </div>
+    <div class="howto-foot">
+      <p class="controls-line">TYPE · ENTER · H hint · S skip</p>
+      <button id="btn-start" class="btn big">START</button>
+    </div>
+  </section>
+
+  <section id="screen-play" class="screen hidden">
+    <header class="hud">
+      <div class="title">WORD WELD</div>
+      <div class="hud-item">SCORE <span id="hud-score">0</span></div>
+      <div class="hud-item">STREAK <span id="hud-streak">×0</span></div>
+      <div class="hud-item">TIME <span id="hud-time">2:30</span></div>
+      <div id="hud-dots" class="dots"></div>
+    </header>
+    <div class="tiles"><span id="tile-a" class="tile"></span><span class="plus">+</span><span id="tile-b" class="tile"></span></div>
+    <div id="blanks" class="blanks"></div>
+    <div id="hint-line" class="hint-line hidden"></div>
+    <div id="banner" class="banner"></div>
+    <div id="banner-sub" class="banner-sub"></div>
+    <div id="why-line" class="why-line"></div>
+    <div id="message" class="message"></div>
+    <div class="buttons">
+      <button id="btn-weld" class="btn">WELD</button>
+      <button id="btn-hint" class="btn">HINT −15</button>
+      <button id="btn-skip" class="btn">SKIP</button>
+    </div>
+    <p class="rules-strip">TYPE the welded word · ENTER to weld · H hint −15 · S skip</p>
+  </section>
+
+  <section id="screen-end" class="screen hidden">
+    <h1 id="end-rank" class="end-rank"></h1>
+    <div class="breakdown">
+      <div id="end-welds" class="break-line"></div>
+      <div id="end-streak" class="break-line"></div>
+      <div id="end-time" class="break-line"></div>
+    </div>
+    <div id="end-total" class="end-total"></div>
+    <div id="end-summary" class="end-summary"></div>
+    <button id="btn-again" class="btn big">PLAY AGAIN</button>
+  </section>
+
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
